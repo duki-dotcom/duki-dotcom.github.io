@@ -1,5 +1,5 @@
 {
-    "version":  "v2.4.605",
+    "version":  "v2.4.606",
     "commands":  [
                      {
                          "name":  "addconfig",
@@ -95,7 +95,7 @@
                      },
                      {
                          "name":  "cmds",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.606"
                      },
                      {
                          "name":  "collision",
