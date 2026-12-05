@@ -1,5 +1,5 @@
 {
-    "version":  "v2.4.606",
+    "version":  "v2.4.607",
     "commands":  [
                      {
                          "name":  "addconfig",
@@ -95,7 +95,7 @@
                      },
                      {
                          "name":  "cmds",
-                         "version":  "v2.4.606"
+                         "version":  "v2.4.607"
                      },
                      {
                          "name":  "collision",
@@ -391,7 +391,7 @@
                      },
                      {
                          "name":  "superblockbreak",
-                         "version":  "v2.4.606"
+                         "version":  "v2.4.607"
                      },
                      {
                          "name":  "supernova",
