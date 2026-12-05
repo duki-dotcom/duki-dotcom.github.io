@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "v2.4.611",
+    "version":  "v2.4.612",
     "commands":  [
                      {
                          "name":  "addconfig",
@@ -15,7 +15,7 @@
                      },
                      {
                          "name":  "aimbot",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "animspeed",
@@ -95,7 +95,7 @@
                      },
                      {
                          "name":  "cmds",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "collision",
@@ -135,7 +135,7 @@
                      },
                      {
                          "name":  "desmos",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "dex",
@@ -179,7 +179,7 @@
                      },
                      {
                          "name":  "ghost",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "goto",
@@ -203,11 +203,11 @@
                      },
                      {
                          "name":  "hotkey",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "inventory",
-                         "version":  "v2.4.611"
+                         "version":  "v2.4.612"
                      },
                      {
                          "name":  "ir3cast",
