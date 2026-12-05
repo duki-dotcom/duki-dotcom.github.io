@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "v2.4.613",
+    "version":  "v2.4.614",
     "commands":  [
                      {
                          "name":  "addconfig",
@@ -15,7 +15,7 @@
                      },
                      {
                          "name":  "aimbot",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "animspeed",
@@ -95,7 +95,7 @@
                      },
                      {
                          "name":  "cmds",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "collision",
@@ -135,7 +135,7 @@
                      },
                      {
                          "name":  "desmos",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "dex",
@@ -151,7 +151,7 @@
                      },
                      {
                          "name":  "feed",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "fileexplorer",
@@ -179,7 +179,7 @@
                      },
                      {
                          "name":  "ghost",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "goto",
@@ -203,11 +203,11 @@
                      },
                      {
                          "name":  "hotkey",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "inventory",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "ir3cast",
@@ -311,7 +311,7 @@
                      },
                      {
                          "name":  "panscript",
-                         "version":  "v2.4.613"
+                         "version":  "v2.4.614"
                      },
                      {
                          "name":  "patfix",
