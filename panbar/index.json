@@ -1,5 +1,5 @@
-{
-    "version":  "v2.4.610",
+﻿{
+    "version":  "v2.4.611",
     "commands":  [
                      {
                          "name":  "addconfig",
@@ -15,7 +15,7 @@
                      },
                      {
                          "name":  "aimbot",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "animspeed",
@@ -95,7 +95,7 @@
                      },
                      {
                          "name":  "cmds",
-                         "version":  "v2.4.610"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "collision",
@@ -109,7 +109,7 @@
                          "name":  "console",
                          "version":  "v2.4.53"
                      },
-                    {
+                     {
                          "name":  "copyanim",
                          "version":  "v2.4.53"
                      },
@@ -135,7 +135,7 @@
                      },
                      {
                          "name":  "desmos",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "dex",
@@ -179,7 +179,7 @@
                      },
                      {
                          "name":  "ghost",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "goto",
@@ -203,11 +203,11 @@
                      },
                      {
                          "name":  "hotkey",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "inventory",
-                         "version":  "v2.4.53"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "ir3cast",
@@ -391,7 +391,7 @@
                      },
                      {
                          "name":  "superblockbreak",
-                         "version":  "v2.4.610"
+                         "version":  "v2.4.611"
                      },
                      {
                          "name":  "supernova",
