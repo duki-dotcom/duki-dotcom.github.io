@@ -1,250 +1,70 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261025181457",
+    "version": "pb3-20261221003551",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
-        "Auth/LegacyKey.lua": {
-            "hash": "djb2:1503268508"
-        },
-        "Commands/Builder.lua": {
-            "hash": "djb2:37687554"
-        },
-        "Commands/Builtins.lua": {
-            "hash": "djb2:63563763"
-        },
-        "Commands/Desmos.lua": {
-            "hash": "djb2:400534668"
-        },
-        "Commands/Embrace.lua": {
-            "hash": "djb2:2056935821"
-        },
-        "Commands/Gameplay.lua": {
-            "hash": "djb2:66997082"
-        },
-        "Commands/Hotkeys.lua": {
-            "hash": "djb2:1149059767"
-        },
-        "Commands/Parser.lua": {
-            "hash": "djb2:251259540"
-        },
-        "Commands/Registry.lua": {
-            "hash": "djb2:783836022"
-        },
-        "Commands/Search.lua": {
-            "hash": "djb2:1188144532"
-        },
-        "Commands/Touhou.lua": {
-            "hash": "djb2:1121365958"
-        },
-        "Core/App.lua": {
-            "hash": "djb2:1715390801"
-        },
         "Core/Features.lua": {
-            "hash": "djb2:1278172008"
+            "hash": "djb2:1364571743"
         },
         "Core/Scope.lua": {
-            "hash": "djb2:992675816"
+            "hash": "djb2:104885864"
         },
-        "Core/Signal.lua": {
-            "hash": "djb2:1009750403"
+        "Features/Autoblock.lua": {
+            "hash": "djb2:1586463467"
         },
-        "Danmaku/Catalog.lua": {
-            "hash": "djb2:1044005119"
+        "Features/AutoblockDetector.lua": {
+            "hash": "djb2:267982558"
         },
-        "Danmaku/Controller.lua": {
-            "hash": "djb2:2110933474"
+        "Features/AutoblockReset.lua": {
+            "hash": "djb2:841187875"
         },
-        "Danmaku/Patterns.lua": {
-            "hash": "djb2:1478874645"
+        "Features/Fire.lua": {
+            "hash": "djb2:570029377"
         },
-        "Divine/Budget.lua": {
-            "hash": "djb2:1165226363"
+        "Features/FoundationDemo.lua": {
+            "hash": "djb2:1223679653"
         },
-        "Divine/Config.lua": {
-            "hash": "djb2:802722173"
+        "Features/Network.lua": {
+            "hash": "djb2:1318879988"
         },
-        "Divine/Geometry.lua": {
-            "hash": "djb2:2142861233"
+        "Features/SetSpell.lua": {
+            "hash": "djb2:1250834680"
         },
-        "Divine/Rig.lua": {
-            "hash": "djb2:1131806753"
+        "Game/AutoblockService.lua": {
+            "hash": "djb2:557088673"
         },
-        "Divine/Service.lua": {
-            "hash": "djb2:1932547945"
+        "Game/Carrier.lua": {
+            "hash": "djb2:1316932944"
         },
-        "ESP/Commands.lua": {
-            "hash": "djb2:722249000"
+        "Game/Roblox.lua": {
+            "hash": "djb2:1367554800"
         },
-        "ESP/Config.lua": {
-            "hash": "djb2:428779503"
+        "Game/SpellAdapter.lua": {
+            "hash": "djb2:238868945"
         },
-        "ESP/Projection.lua": {
-            "hash": "djb2:771414138"
+        "Game/SpellService.lua": {
+            "hash": "djb2:1724346165"
         },
-        "ESP/Renderer.lua": {
-            "hash": "djb2:2112702707"
+        "Net/Codec.lua": {
+            "hash": "djb2:1747711102"
         },
-        "Effects/Math3.lua": {
-            "hash": "djb2:975124564"
+        "Net/PB2Say.lua": {
+            "hash": "djb2:1418435814"
         },
-        "Game/Commands/age.lua": {
-            "hash": "djb2:1095755134"
+        "Net/Service.lua": {
+            "hash": "djb2:456498965"
         },
-        "Game/Commands/anchor.lua": {
-            "hash": "djb2:1143290160"
+        "Services/Obsidian.lua": {
+            "hash": "djb2:85369750"
         },
-        "Game/Commands/autoblock.lua": {
-            "hash": "djb2:374567116"
-        },
-        "Game/Commands/broom.lua": {
-            "hash": "djb2:800859444"
-        },
-        "Game/Commands/deletevelocity.lua": {
-            "hash": "djb2:1337202098"
-        },
-        "Game/Commands/effect.lua": {
-            "hash": "djb2:542906110"
-        },
-        "Game/Commands/fire.lua": {
-            "hash": "djb2:1449044326"
-        },
-        "Game/Commands/gravity.lua": {
-            "hash": "djb2:517976772"
-        },
-        "Game/Commands/jumpheight.lua": {
-            "hash": "djb2:1814834195"
-        },
-        "Game/Commands/resetanims.lua": {
-            "hash": "djb2:273652547"
-        },
-        "Game/Commands/sit.lua": {
-            "hash": "djb2:1555118530"
-        },
-        "Game/Commands/spell.lua": {
-            "hash": "djb2:584921117"
-        },
-        "Game/Commands/walkspeed.lua": {
-            "hash": "djb2:335794778"
-        },
-        "Game/Players.lua": {
-            "hash": "djb2:91490960"
-        },
-        "Game/Spectate.lua": {
-            "hash": "djb2:781401889"
-        },
-        "Game/Spells.lua": {
-            "hash": "djb2:1302775435"
-        },
-        "Game/Tasks.lua": {
-            "hash": "djb2:383038338"
-        },
-        "Graph/Expression.lua": {
-            "hash": "djb2:380631359"
-        },
-        "Graph/Model.lua": {
-            "hash": "djb2:1523956259"
-        },
-        "Graph/Renderer.lua": {
-            "hash": "djb2:885549992"
-        },
-        "Graph/Sampler.lua": {
-            "hash": "djb2:1909226357"
-        },
-        "Hotkeys/Input.lua": {
-            "hash": "djb2:601808130"
-        },
-        "Hotkeys/Keys.lua": {
-            "hash": "djb2:1390097184"
-        },
-        "Hotkeys/Profiles.lua": {
-            "hash": "djb2:1869225305"
-        },
-        "Hotkeys/Runner.lua": {
-            "hash": "djb2:216724432"
-        },
-        "Hotkeys/Storage.lua": {
-            "hash": "djb2:324247989"
-        },
-        "Hotkeys/TouhouPresets.lua": {
-            "hash": "djb2:1468956570"
-        },
-        "Services/Errors.lua": {
-            "hash": "djb2:299622151"
-        },
-        "Services/FileSystem.lua": {
-            "hash": "djb2:1315549126"
-        },
-        "Services/History.lua": {
-            "hash": "djb2:295054955"
-        },
-        "Services/Log.lua": {
-            "hash": "djb2:280052627"
-        },
-        "Services/Notifications.lua": {
-            "hash": "djb2:906684726"
-        },
-        "Services/Session.lua": {
-            "hash": "djb2:1698169472"
-        },
-        "Services/Terminal.lua": {
-            "hash": "djb2:1790938383"
-        },
-        "Services/TerminalCommands.lua": {
-            "hash": "djb2:389077180"
-        },
-        "Services/Theme.lua": {
-            "hash": "djb2:1344435355"
-        },
-        "Services/Transport.lua": {
-            "hash": "djb2:832828377"
-        },
-        "Themes/Cherry.lua": {
-            "hash": "djb2:1285110878"
-        },
-        "Themes/Moon.lua": {
-            "hash": "djb2:1483214803"
-        },
-        "Themes/Sky.lua": {
-            "hash": "djb2:1906495701"
-        },
-        "UI/CommandDetails.lua": {
-            "hash": "djb2:810855324"
-        },
-        "UI/Console.lua": {
-            "hash": "djb2:925517472"
-        },
-        "UI/Controls.lua": {
-            "hash": "djb2:1904538775"
-        },
-        "UI/ESPSettings.lua": {
-            "hash": "djb2:62466772"
-        },
-        "UI/Graph.lua": {
-            "hash": "djb2:1706004923"
-        },
-        "UI/HotkeySettings.lua": {
-            "hash": "djb2:568199107"
-        },
-        "UI/Input.lua": {
-            "hash": "djb2:106806760"
-        },
-        "UI/Login.lua": {
-            "hash": "djb2:1779686720"
-        },
-        "UI/Notifications.lua": {
-            "hash": "djb2:1566721450"
+        "Services/RemoteExec.lua": {
+            "hash": "djb2:758756746"
         },
         "UI/Shell.lua": {
-            "hash": "djb2:1145607093"
-        },
-        "UI/Toast.lua": {
-            "hash": "djb2:1176782755"
-        },
-        "UI/Window.lua": {
-            "hash": "djb2:411474105"
+            "hash": "djb2:41062418"
         },
         "main.lua": {
-            "hash": "djb2:118123842"
+            "hash": "djb2:1198111785"
         }
     }
 }
