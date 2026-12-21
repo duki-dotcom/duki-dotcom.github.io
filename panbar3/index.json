@@ -1,43 +1,37 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261221003551",
+    "version": "pb3-20261221012314",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
         "Core/Features.lua": {
-            "hash": "djb2:1364571743"
+            "hash": "djb2:1589676229"
         },
         "Core/Scope.lua": {
             "hash": "djb2:104885864"
         },
         "Features/Autoblock.lua": {
-            "hash": "djb2:1586463467"
+            "hash": "djb2:819251376"
         },
         "Features/AutoblockDetector.lua": {
             "hash": "djb2:267982558"
         },
         "Features/AutoblockReset.lua": {
-            "hash": "djb2:841187875"
+            "hash": "djb2:2007346891"
         },
         "Features/Fire.lua": {
-            "hash": "djb2:570029377"
-        },
-        "Features/FoundationDemo.lua": {
-            "hash": "djb2:1223679653"
-        },
-        "Features/Network.lua": {
-            "hash": "djb2:1318879988"
+            "hash": "djb2:2025732978"
         },
         "Features/SetSpell.lua": {
-            "hash": "djb2:1250834680"
+            "hash": "djb2:1639604269"
         },
         "Game/AutoblockService.lua": {
             "hash": "djb2:557088673"
         },
         "Game/Carrier.lua": {
-            "hash": "djb2:1316932944"
+            "hash": "djb2:871978184"
         },
         "Game/Roblox.lua": {
-            "hash": "djb2:1367554800"
+            "hash": "djb2:53755312"
         },
         "Game/SpellAdapter.lua": {
             "hash": "djb2:238868945"
@@ -45,26 +39,23 @@
         "Game/SpellService.lua": {
             "hash": "djb2:1724346165"
         },
-        "Net/Codec.lua": {
-            "hash": "djb2:1747711102"
+        "Game/TeleportService.lua": {
+            "hash": "djb2:731780550"
         },
-        "Net/PB2Say.lua": {
-            "hash": "djb2:1418435814"
+        "Net/Codec.lua": {
+            "hash": "djb2:1553441145"
         },
         "Net/Service.lua": {
-            "hash": "djb2:456498965"
+            "hash": "djb2:1559826466"
         },
-        "Services/Obsidian.lua": {
-            "hash": "djb2:85369750"
+        "ThirdParty/Centurion.lua": {
+            "hash": "djb2:174425152"
         },
-        "Services/RemoteExec.lua": {
-            "hash": "djb2:758756746"
-        },
-        "UI/Shell.lua": {
-            "hash": "djb2:41062418"
+        "UI/Commands.lua": {
+            "hash": "djb2:1499723552"
         },
         "main.lua": {
-            "hash": "djb2:1198111785"
+            "hash": "djb2:1459932397"
         }
     }
 }
