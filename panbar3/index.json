@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261221205431",
+    "version": "pb3-20261221212831",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
         "Core/Features.lua": {
@@ -34,10 +34,10 @@
             "hash": "djb2:2045079334"
         },
         "Game/FormationService.lua": {
-            "hash": "djb2:1739618455"
+            "hash": "djb2:1882379616"
         },
         "Game/LegacyService.lua": {
-            "hash": "djb2:1503433848"
+            "hash": "djb2:1411444846"
         },
         "Game/Roblox.lua": {
             "hash": "djb2:570563483"
@@ -61,7 +61,7 @@
             "hash": "djb2:677514137"
         },
         "UI/Commands.lua": {
-            "hash": "djb2:1387547980"
+            "hash": "djb2:1142912112"
         },
         "UI/Notifications.lua": {
             "hash": "djb2:254319583"
