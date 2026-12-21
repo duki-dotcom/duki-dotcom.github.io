@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261221025336",
+    "version": "pb3-20261221032351",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
         "Core/Features.lua": {
@@ -52,16 +52,16 @@
             "hash": "djb2:593970620"
         },
         "Net/Service.lua": {
-            "hash": "djb2:1851208115"
+            "hash": "djb2:1696737954"
         },
         "ThirdParty/Centurion.lua": {
             "hash": "djb2:1197670916"
         },
         "UI/Commands.lua": {
-            "hash": "djb2:1181957648"
+            "hash": "djb2:1288846536"
         },
         "main.lua": {
-            "hash": "djb2:1800114462"
+            "hash": "djb2:1144014566"
         }
     }
 }
