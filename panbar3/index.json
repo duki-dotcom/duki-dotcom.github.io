@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261221032351",
+    "version": "pb3-20261221033927",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
         "Core/Features.lua": {
@@ -37,7 +37,7 @@
             "hash": "djb2:2102015720"
         },
         "Game/Roblox.lua": {
-            "hash": "djb2:795370901"
+            "hash": "djb2:1923316987"
         },
         "Game/SpellAdapter.lua": {
             "hash": "djb2:238868945"
@@ -58,10 +58,16 @@
             "hash": "djb2:1197670916"
         },
         "UI/Commands.lua": {
-            "hash": "djb2:1288846536"
+            "hash": "djb2:720444559"
+        },
+        "UI/Notifications.lua": {
+            "hash": "djb2:1554493409"
+        },
+        "UI/Theme.lua": {
+            "hash": "djb2:1829021839"
         },
         "main.lua": {
-            "hash": "djb2:1144014566"
+            "hash": "djb2:523616220"
         }
     }
 }
