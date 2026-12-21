@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "version": "pb3-20261221015346",
+    "version": "pb3-20261221015908",
     "hashAlgorithm": "djb2-mod-2147483647",
     "files": {
         "Core/Features.lua": {
@@ -58,7 +58,7 @@
             "hash": "djb2:313837379"
         },
         "main.lua": {
-            "hash": "djb2:283015999"
+            "hash": "djb2:826505755"
         }
     }
 }
